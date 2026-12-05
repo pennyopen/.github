@@ -1,4 +1,4 @@
-<img width="200" height="45" alt="Penny logo" src="https://github.com/user-attachments/assets/920fab81-dbbb-4c13-b0a6-b79f150abfd2" />
+<img width="185" height="45" alt="Penny logo" src="https://github.com/user-attachments/assets/920fab81-dbbb-4c13-b0a6-b79f150abfd2" />
 
 # Organization Security Policy
 
