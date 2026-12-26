@@ -25,6 +25,6 @@ We request that you follow the following responsible disclosure policies, to pre
 
 Please visit our website for the current Vulnerability Disclosure Policy. This Security Policy covers the essentials of vulnerability disclosure, but doesn't cover our vulnerability scope and additional information on how your request can be reviewed and resolved as soon as possible. We encourage you to read it and follow the guidelines listed before submitting your report.
 
-[View Policy](https://getpenny.lv/en/vulnerabilities)
+[View Policy](https://getpenny.lv/vulnerabilities)
 
 Thank you for your contributions and help in making Penny and its software better and safer for everyone!
